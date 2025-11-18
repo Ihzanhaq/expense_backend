@@ -1,0 +1,30 @@
+{
+  "expense": [
+    {
+      "id": "f1f3",
+      "expenseDetails": "Electricity",
+      "expenseAmt": "1000"
+    },
+    {
+      "id": "a6b0",
+      "expenseDetails": "Education Fee",
+      "expenseAmt": "3000"
+    },
+    {
+      "id": "a6c6",
+      "expenseDetails": "Travel",
+      "expenseAmt": "2000"
+    },
+    {
+      "id": "f730",
+      "expenseDetails": "Food",
+      "expenseAmt": "5000"
+    }
+  ],
+  "budget": [
+    {
+      "id": "1",
+      "budget": "20000"
+    }
+  ]
+}
